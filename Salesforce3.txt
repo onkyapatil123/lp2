@@ -1,0 +1,28 @@
+1.Go to settings then click on developer console
+2. File new apex class
+
+public class LinearSearch {
+
+    public static void main() {
+
+        Integer[] arr = new Integer[]{10, 20, 30, 40, 50};
+        Integer key = 30;
+
+        for (Integer i = 0; i < arr.size(); i++) {
+
+            if (arr[i] == key) {
+                System.debug('Element found at index: ' + i);
+                return;
+            }
+        }
+
+        System.debug('Element not found');
+    }
+}
+
+
+3.Debug- Open Anonymous window
+LinearSearch.main()
+
+
+4.Bottom debug only

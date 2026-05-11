@@ -1,0 +1,7 @@
+Google Cloud Engine
+
+
+1.search App Engine Admin API
+2.Activate cloud shell right corner
+3.Go to GitHub create a .py file copy the https url
+4.git clone url
